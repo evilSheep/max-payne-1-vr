@@ -51,9 +51,24 @@ The right stick turns smoothly by default. In **VR Settings > Turning**, choose 
 
 ## Holster vibration
 
-Your controller vibrates when a hand reaches a holster, draws from it or puts a gun in it. Turn that off for the
-chest holsters or the shoulder holster with **Disable Chest Holster Haptics** and **Disable Shoulder Holster Haptics**
-in VR Settings > Weapons & Grips.
+Your controller vibrates when your hand moves to a holster or pocket it can use, once per visit, and when you draw
+from it or put a gun in it. Max's body moving a holster onto a still hand doesn't vibrate. Turn that off for the chest
+holsters and the painkillers, or for the shoulder holster and the grenades, with **Disable Chest Holster Haptics** and
+**Disable Shoulder Holster Haptics** in VR Settings > Weapons & Grips.
+
+With **Smaller Holster Zones** (VR Settings > Weapons & Grips), the holsters and the painkiller and grenade pockets
+reach a quarter less far, for fewer accidental grabs.
+
+## Grip Mode
+
+In **VR Settings > Weapons & Grips > Grip Mode**, choose **Hold** (the default: hold grip to keep hold) or **Toggle**:
+squeeze grip once to take a gun or a body, and again to let go. **Toggle Off-hand Grip** does the same for your second
+hand on a two-handed gun. Magazines, slides, painkillers and grenades are always held with grip.
+
+## Crouching for real
+
+Crouch in your room and Max's body follows your head down. Go low enough and Max crouches as he does with the stick;
+stand up and he stands.
 
 ## Ragdolls
 
