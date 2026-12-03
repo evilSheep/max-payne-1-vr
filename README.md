@@ -2,7 +2,7 @@
 
 ☕ Support on Ko-fi: [https://ko-fi.com/evilsheep](https://ko-fi.com/evilsheep)
 
-[Download v1.0.1](https://github.com/evilSheep/max-payne-1-vr/releases/latest)
+[Download v1.0.2](https://github.com/evilSheep/max-payne-1-vr/releases/latest)
 
 [YouTube channel](https://www.youtube.com/@1EvilSheep1)
 
@@ -41,6 +41,17 @@ Play as Max with tracked hands, physical weapons, manual reloading and bullet-ti
 - Ammo can be grabbed from either hip.
 - Painkillers can be grabbed from your upper chest; bring the bottle to your mouth to take one.
 - Grenades and Molotovs are on your left shoulder.
+
+## Basic controls
+
+- **Game menu:** double-tap **X | Square**, or press the **Menu | Options** button.
+- **Painkiller:** tap **X | Square**.
+- **Quick Save:** hold **X | Square** for 1 second. When you are dead, the same hold loads the latest quicksave.
+- **Eject a magazine:** **Y / B | Triangle / Circle**.
+- **Bullet time:** **A | Cross**; with the left stick pushed, a shoot dodge.
+- **Jump / crouch:** right stick up / down.
+
+Every button is in the [controller guide](CONTROLS.md).
 
 ## Requirements
 
